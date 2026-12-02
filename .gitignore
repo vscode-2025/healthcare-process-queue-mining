@@ -1,0 +1,38 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+*.csv
+*.pkl
+*.h5
+.DS_Store
+.streamlit/
+
+# Python environments
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Local configuration
+.DS_Store
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Private datasets
+data/
+*.csv
+*.xlsx
+*.parquet
+*.pkl
+*.pickle
+*.db
+*.sqlite*
+*.zip
+*.log
